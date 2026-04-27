@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAYA HELM</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .site-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            border-bottom: 1px solid #eee;
+            background: #fff;
+            position: sticky; 
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #F4CD0B;
+        }
+
+        .nav-menu a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .nav-menu a:hover {
+            color: #000;
+        }
+
+        /* CSS Footer */
+        .site-footer {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+            background: #F8E463;
+            border-top: 1px solid #eee;
+        }
+
+        .footer-info p {
+            font-size: 13px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #555;
+            font-size: 13px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        button {
+            cursor: pointer;
+            padding: 10px 20px;
+            background-color: #F8E463;
+            color: #333;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .product-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product-item {
+            border: 1px solid #ddd;
+            padding: 15px;
+            width: 200px;
+            text-align: center;
+        }
+
+        .product-item img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">JAYA HELM</a>
+    <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="#produk-unggulan">ProduK</a>
+        <a href="#kontak">kontak</a>
+        <a href="cart.html">Keranjang</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 style="text-align: center; margin-top: 20px;">Selamat datang di Jaya Helm</h>
+                <div style="text-align: center;">
+                    <button type="button" onclick="location.href='#produk-unggulan'">Beli sekarang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="produk-unggulan">
+        <div class="container" style="padding-top: 60px;">
+            <h2 style="text-align: center;">Produk unggulan</h2>
+            <div class="product-grid">
+                
+                <article class="product-item">
+                    <img src="https://cdn.corenexis.com/files/c/5866454720.jpg" alt="Helm">
+                    <h3>Helm bogo kuning</h3>
+                    <p class="price">Rp 70.000</p>
+                    <button class="btn-cart">Tambah ke keranjang</button>
+                </article>
+
+                <article class="product-item">
+                    <img src="https://cdn.corenexis.com/files/c/4694615720.png" alt="Helm">
+                    <h3>Helm bogo bintang</h3>
+                    <p class="price">Rp 70.000</p>
+                    <button class="btn-cart">Tambah ke keranjang</button>
+                </article>
+
+                <article class="product-item">
+                    <img src="https://cdn.corenexis.com/files/c/1411724720.png" alt="Helm">
+                    <h3>Helm bogo bunga</h3>
+                    <p class="price">Rp 70.000</p>
+                    <button class="btn-cart">Tambah ke keranjang</button>
+                </article>
+
+                <article class="product-item">
+                    <img src="https://cdn.corenexis.com/files/c/9218558720.png" alt="Helm">
+                    <h3>Helm Bogo Visor</h3>
+                    <p class="price">Rp 100.000</p>
+                    <button class="btn-cart">Tambah ke keranjang</button>
+                </article>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer" id="kontak">
+    <div class="footer-info">
+        <p>&copy; 2026 Jaya helm Official. All rights reserved.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://wa.me/62895412859941">Telephone : 0895-4128-59941</a>
+        <a href="mailto:Jayahelm88@gmail.com">E mail: Jayahelm88@gmail.com</a>
+        <a href="https://www.instagram.com/Jaya_helm_" target="_blank">Instagram : @Jaya_helm_</a>
+    </div>
+</footer>
+
+</body>
+</html>
